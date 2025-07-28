@@ -1,0 +1,101 @@
+.timeline-wrapper {
+    padding: 60px 20px;
+    background: #0f1121;
+    color: white;
+    text-align: center;
+  }
+  
+  .timeline-title {
+    font-size: 32px;
+    margin-bottom: 40px;
+  }
+  
+  .timeline {
+    position: relative;
+    max-width: 1100px;
+    margin: auto;
+  }
+  
+  .timeline::after {
+    content: '';
+    position: absolute;
+    width: 6px;
+    background-color: #5a56e3;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    margin-left: -3px;
+  }
+  
+  .timeline-item {
+    padding: 20px 30px;
+    position: relative;
+    width: 50%;
+    box-sizing: border-box;
+  }
+  
+  .timeline-item.left {
+    left: 0;
+  }
+  
+  .timeline-item.right {
+    left: 52%;
+  }
+  
+  .timeline-item .timeline-content {
+    background: #1c1f3a;
+    color: white;
+    position: relative;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.4);
+    text-align: left;
+  }
+  
+
+  .timeline-icon {
+    height: 52px;
+    width: 52px;
+    font-size: 28px;
+    position: absolute;
+    top: 20px;
+    left: -45px;
+    background: #fff;
+    color: #333;
+    padding: 10px;
+    border-radius: 50%;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+  }
+  
+  .timeline-date {
+    font-weight: bold;
+    color: #8c8fff;
+    margin-bottom: 10px;
+  }
+  
+  .timeline-heading {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+  
+  /* Make responsive */
+  @media screen and (max-width: 768px) {
+    .timeline::after {
+      left: 31px;
+    }
+  
+    .timeline-item {
+      width: 100%;
+      padding-left: 70px;
+      padding-right: 25px;
+    }
+  
+    .timeline-item.right {
+      left: 0%;
+    }
+  
+    .timeline-icon {
+      left: 15px;
+    }
+  }
+  
